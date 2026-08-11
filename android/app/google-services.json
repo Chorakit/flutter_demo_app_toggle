@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "813304179828",
+    "project_id": "demoapp-test-e9138",
+    "storage_bucket": "demoapp-test-e9138.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:813304179828:android:c8541b4478310a7227f521",
+        "android_client_info": {
+          "package_name": "com.unks.demoApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3dyWJk5OBdObc7_kVNLgaSisnHdkiEFI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
