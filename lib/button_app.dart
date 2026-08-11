@@ -64,7 +64,7 @@ class _TestScreenState extends State<TestScreen> {
       if (!mounted) return;
       setState(() {
         _showButton = value;
-        _status = '${_rc.lastFetchStatus.name}  |  ค่า = $value';
+        _status = '${_rc.lastFetchStatus.name}  |  value = $value';
       });
     } catch (e) {
       debugPrint('fetch fail: $e');
